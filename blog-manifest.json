@@ -8,7 +8,7 @@
     "fr"
   ],
   "timezone": "Europe/Paris",
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-23",
   "previewDrafts": false,
   "articles": [],
   "pages": {
@@ -367,17 +367,17 @@
     {
       "path": "en/feed.xml",
       "bytes": 495,
-      "sha256": "55dc5a6f5b36b92af57a6d3c154574af9ce0b98e41489107831af9556eb528c7"
+      "sha256": "9af0b46c677d2a4e788e8233449013b13fe8ad4f561013b4e7bfdf7aa24ddc64"
     },
     {
       "path": "feed.xml",
       "bytes": 493,
-      "sha256": "8de209d3a59d4bbbb83835fe25fd0f45bb11cc8ee91e8b1e534b39e4b98f9204"
+      "sha256": "65afe1ceb813038226e9d66609edc54054424ccaa723176b852de0ccdad61f0c"
     },
     {
       "path": "fr/feed.xml",
       "bytes": 496,
-      "sha256": "c8f12278bc57a70f85a8b28bfbb864cab3182ed6682cd75b76a16aeae844ddf0"
+      "sha256": "2f07a1ce88c6a433a81dbb6035319e8c6601f28a7b2c14f9785fe0760602d64e"
     },
     {
       "path": "images/me.jpeg",
@@ -392,7 +392,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 270,
-      "sha256": "f588b96355039921062b44736d1e3cab3240bb6fb1c6ef43751bcc55228d643b"
+      "sha256": "5025050b1b06765fa1854606eea09789912dd18267d62b1a3db31086bf300b01"
     }
   ]
 }
